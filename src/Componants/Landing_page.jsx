@@ -324,7 +324,7 @@ function Landing_page() {
           </div>
           <div className="copyright-text1">
             {" "}
-            <a href="">PrivacyPolicy Terms of Service Accessibility</a>
+            <a href="/">PrivacyPolicy Terms of Service Accessibility</a>
           </div>
         </div>
       </div>
