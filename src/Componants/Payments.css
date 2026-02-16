@@ -1,0 +1,361 @@
+.Payments-container{
+    min-height: 1450px ;
+    width: 82%;
+    margin: auto;
+    padding: 20px 0;
+}
+.Payments-review{
+    font-size: 12px;
+    font-weight: 300;
+    display: flex;
+    justify-content: space-between;
+}
+.Export-green{
+    width: 140px;
+    height: 37px;
+    border-radius: 7px;
+    background-color:#00BE4B;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 15px;
+    font-weight: 500;
+    margin-right: 60px;
+    cursor: pointer;
+}
+.Payments-container .blue-color-div{
+    width: 25%;
+    height: 67px;
+    border-radius: 10px;
+    background-color: #D8E3F9;
+    border: 1px solid #0E49F8;
+    margin: 20px 10px 30px 0;
+    padding: 0 0 0 20px;
+    font-size: 20px;
+    font-weight: 300;
+    line-height: 20px;
+}
+.Payments-container .blue-color-div span{
+    font-size: 12px;
+}
+.Payments-container .green-color-div{
+    width: 25%;
+    height: 67px;
+    border-radius: 10px;
+    background-color: #BFEED5;
+    border: 1px solid #00AB40;
+    margin: 20px 10px 30px 0;
+    padding: 0px 0 0 20px;
+    font-size: 20px;
+    font-weight: 300;
+    line-height: 20px;
+}
+ .Payments-container .green-color-div span{
+    font-size: 12px;
+}
+.Payments-container .purple-color-div{
+    width: 25%;
+    height: 67px;
+    border-radius: 10px;
+    background-color: #F3ECF8;
+    border: 1px solid #8F1DFA;
+
+    margin: 20px 10px 30px 0;
+    padding: 0px 0 0 20px;
+    font-size: 20px;
+    font-weight: 300;
+    line-height: 20px;
+}
+.Payments-container .purple-color-div span{
+    font-size: 12px;
+}
+ .Payments-container .red-color-div{
+    width: 25%;
+    height: 67px;
+    border-radius: 10px;
+    background-color:#FDE8E8;
+    border: 1px solid #F67D7D;
+
+    margin: 20px 0px 30px 0;
+    padding: 0px 0 0 20px;
+    font-size: 20px;
+    font-weight: 300;
+    line-height: 20px;
+}
+.Payments-container .red-color-div span{
+    font-size: 12px;
+}
+.Revenue-container{
+    height: 230px;
+    width: 49%;
+    border: 1px solid gray;
+    border-radius: 10px;
+    padding: 10px 20px;
+    font-size: 12px;
+    font-weight: 600 !important;
+}
+.Revenue-container span{
+    font-size: 11px;
+    font-weight: 300;
+}
+.Revenue-container .status-gray{
+    height: 7px;
+    width: 100%;
+    background-color: #EDEDED;
+    border-radius: 10px;
+}
+.Revenue-container .status-blue{
+    height: 7px;
+    width: 65%;
+    background-color:#1955FA;
+    border-radius: 10px;
+}
+.Revenue-container .status-green{
+    height: 7px;
+    width: 35%;
+    background-color:#00BE4B;
+    border-radius: 10px;
+}
+.Revenue-container .status-gold{
+    height: 7px;
+    width: 20%;
+    background-color:#F6A30A;
+    border-radius: 10px;
+}
+.Revenue-container .status-red{
+    height: 7px;
+    width: 10%;
+    background-color:#FA191C;
+    border-radius: 10px;
+}
+.Revenue-container1{
+    height: 230px;
+    width: 49%;
+    border: 1px solid gray;
+    border-radius: 10px;
+    padding: 10px 20px;
+    font-size: 12px;
+    font-weight: 600 !important;
+}
+.Revenue-container1 span{
+    font-size: 11px;
+    font-weight: 300;
+}
+.Revenue-container1 .status-green1{
+    height: 7px;
+    width: 65%;
+    background-color:#00BE4B;
+    border-radius: 10px;
+}
+.Revenue-container1 .status-green2{
+    height: 7px;
+    width: 50%;
+    background-color:#00BE4B;
+    border-radius: 10px;
+}
+.Revenue-container1 .status-green3{
+    height: 7px;
+    width: 40%;
+    background-color:#00BE4B;
+    border-radius: 10px;
+}
+.Revenue-container1 .status-green4{
+    height: 7px;
+    width: 30%;
+    background-color:#00BE4B;
+    border-radius: 10px;
+}
+.Revenue-container1 .status-green5{
+    height: 7px;
+    width: 20%;
+    background-color:#00BE4B;
+    border-radius: 10px;
+}
+.Payment-gateway{
+    height: 360px;
+    width: 100%;
+    border: 1px solid gray;
+    border-radius: 10px;
+    margin: 30px 0;
+    padding: 15px 20px;
+    font-size: 12px;
+    font-weight: 500;
+}
+.Remita-Gateway{
+    height: 104px;
+    width: 32%;
+    border-radius: 10px;
+    border: 2px solid #0EB650;
+    background-color: #E0FFEE;
+    padding: 10px 20px;
+    margin-top: 20px;
+    font-weight: 300;
+}
+.Remita-Gateway .Active-green{
+    width: 50px;
+    height: 19px;
+    background-color: #B3EECA;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+.Success-Rate{
+    height: 104px;
+    width: 32%;
+    border-radius: 10px;
+    border: 2px solid #526BB7;
+    background-color: #E1EEFF;
+    padding: 10px 20px;
+    margin-top: 20px;
+    font-weight: 300;
+}
+.Avg-Settlement{
+    height: 104px;
+    width: 32%;
+    border-radius: 10px;
+    border: 2px solid #A671A6;
+    background-color: #F7F3F9;
+    padding: 10px 20px;
+    margin-top: 20px;
+    font-weight: 300;
+}
+.Avg-Settlement .pink{
+    font-size: 20px;
+    color: #7E08B8;
+}
+.Payment-gateway .Auto-Revenue{
+    height: 166px;
+    width: 100%;
+    border: 2px solid #B4BEFF;
+    border-radius: 10px;
+    background-color: #E5E9FB;
+    padding: 10px 15px;
+    margin-top: 15px;
+}
+.Auto-Revenue span{
+    font-weight: 300;
+    color: #182A9F;
+}
+.Government-Account{
+    height: 80px;
+    width: 48.5%;
+    background-color: #FFFFFF;
+    margin: 5px;
+    border-radius: 10px;
+    padding: 10px 15px;
+}
+.Government-Account span{
+    font-size: 14px;
+    color: #00AB40;
+    font-weight: 400;
+}
+.Partner-Account{
+    height: 80px;
+    width: 48.5%;
+    background-color: #FFFFFF;
+    margin: 5px;
+    border-radius: 10px;
+    padding: 10px 15px;
+}
+.Partner-Account span{
+    font-size: 14px;
+    color: #0525F3;
+    font-weight: 400;
+}
+.Recent-Transactions{
+    height: 300px;
+    width: 100%;
+    border-radius: 10px;
+    border: 1px solid gray;
+    padding: 30px 20px;
+    font-size: 12px;
+    font-weight: 600 !important;
+}
+.Recent-Transactions .title{
+    height: 42px;
+    width: 100%;
+    background-color: #F0F0F0;
+    border-radius: 5px;
+    margin-top: 30px;
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 25px;
+    font-size: 11px;
+    font-weight: 600 !important;
+}
+.Recent-Transactions .sub-title{
+    height: 42px;
+    width: 100%;
+    border-radius: 5px;
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 25px;
+    font-size: 10px;
+    font-weight: 200 !important;
+    border-bottom: 2px solid gray;
+}
+.Recent-Transactions .sub-title .Pending-yellow{
+    height: 19px;
+    width: 64px;
+    border-radius: 10px;
+   background-color: #FFEFAF;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.Recent-Transactions .sub-title .settled-green{
+    height: 19px;
+    width: 64px;
+    border-radius: 10px;
+  background-color: #ade1c2;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: green;
+}
+.Reconciliation-Engine{
+    height: 255px;
+    width: 100%;
+    border: 1px solid gray;
+    border-radius: 10px;
+    margin: 30px 0;
+    padding: 20px 30px;
+    font-size: 12px;
+    font-weight: 600;
+
+}
+.Reconciliation-Engine .Last-Reconciliation{
+    height: 178px;
+    width: 49%;
+    border: 1px solid gray;
+    border-radius: 10px;
+    margin-top: 15px;
+    padding: 10px 15px;
+    font-weight: 400;
+}
+.Reconciliation-Engine .Next-Reconciliation{
+     height: 178px;
+    width: 49%;
+    border: 1px solid gray;
+    border-radius: 10px;
+    margin-top: 15px;
+    padding: 10px 15px;
+    font-weight: 400;
+}
+.Next-Reconciliation .Run-blue{
+    height: 25px;
+    width: 100%;
+    border-radius: 5px;
+    background-color:   #0525F3;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 12px;
+    font-weight: 600;
+    margin-top: 10px;
+}

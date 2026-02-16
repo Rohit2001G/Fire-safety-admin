@@ -1,0 +1,407 @@
+.Inspection-container{
+    min-height: 1850px ;
+    width: 82%;
+    margin: auto;
+    padding: 20px 0;
+}
+.Inspection-review{
+    font-size: 12px;
+    font-weight: 300;
+    display: flex;
+    justify-content: space-between;
+}
+.manual-blue{
+    width: 131px;
+    height: 28px;
+    border-radius: 7px;
+    background-color: #425BFF;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 11px;
+    font-weight: 500;
+}
+.yellow-color-div{
+    width: 25%;
+    height: 67px;
+    border-radius: 10px;
+    background-color: #FFEEBB;
+    margin: 20px 10px 30px 0;
+    padding: 20px 0 0 20px;
+    font-size: 20px;
+    font-weight: 300;
+    line-height: 20px;
+}
+.yellow-color-div span{
+    font-size: 12px;
+}
+.purple-color-div{
+    width: 25%;
+    height: 67px;
+    border-radius: 10px;
+    background-color: #C2D6FF;
+    margin: 20px 10px 30px 0;
+    padding: 20px 0 0 20px;
+    font-size: 20px;
+    font-weight: 300;
+    line-height: 20px;
+}
+.purple-color-div span{
+    font-size: 12px;
+}
+.Inspection-container .pink-color-div{
+    width: 25%;
+    height: 67px;
+    border-radius: 10px;
+    background-color: #EEE1F7;
+    margin: 20px 10px 30px 0;
+    padding: 20px 0 0 20px;
+    font-size: 20px;
+    font-weight: 300;
+    line-height: 20px;
+}
+.Inspection-container .pink-color-div span{
+    font-size: 12px;
+}
+ .Inspection-container .green-color-div{
+    width: 25%;
+    height: 67px;
+    border-radius: 10px;
+    background-color:#E0FFEE;
+    margin: 20px 0px 30px 0;
+    padding: 20px 0 0 20px;
+    font-size: 20px;
+    font-weight: 300;
+    line-height: 20px;
+}
+.Inspection-container .green-color-div span{
+    font-size: 12px;
+}
+.Auto-Assignment{
+    width: 100%;
+    height: 140px;
+    border: 2px solid gray;
+    border-radius: 10px;
+    font-size: 13px;
+    font-weight: 300;
+    padding: 20px 15px;
+
+}
+.Auto-Assignment .Active-green{
+    width: 65px;
+    height: 18px;
+    background-color: #BFEED5;
+    display: flex;
+    align-items: center;
+    font-size: 12px;
+    font-weight: 400;
+    border-radius: 15px;
+    margin-right: 40px;
+}
+.Auto-Assignment .Active-green .dot-green{
+    height: 5px;
+    width: 5px;
+    background-color: green;
+    border-radius: 50%;
+    margin-left: 10px;
+    margin-right: 5px;
+}
+.Auto-Assignment .purple-color-div{
+    width: 33%;
+    height: 67px;
+    border-radius: 10px;
+    background-color: #C2D6FF;
+    margin: 20px 10px 30px 0;
+    padding: 10px 0 10px 20px;
+    font-size: 11px;
+    font-weight: 300;
+    line-height: 25px;
+}
+.Auto-Assignment .purple-color-div span{
+    font-size: 20px;
+    font-weight: 400;
+    color: #0525F3;
+}
+.Auto-Assignment .green-color-div{
+    width: 33%;
+    height: 67px;
+    border-radius: 10px;
+    background-color: #E0FFEE;
+    margin: 20px 10px 30px 0;
+    padding: 10px 0 10px 20px;
+    font-size: 11px;
+    font-weight: 300;
+    line-height: 25px;
+}
+.Auto-Assignment .green-color-div span{
+    font-size: 20px;
+    font-weight: 400;
+    color: #00AB40;
+}
+.Auto-Assignment .red-color-div{
+    width: 33%;
+    height: 67px;
+    border-radius: 10px;
+    background-color:#FFEDED;
+    margin: 20px 0px 30px 0;
+    padding: 10px 0 10px 20px;
+    font-size: 11px;
+    font-weight: 300;
+    line-height: 25px;
+}
+.Auto-Assignment .red-color-div span{
+    font-size: 20px;
+    font-weight: 400;
+    color: #8C09BC;
+}
+.Scheduled-container{
+    height: 801px;
+    width: 100%;
+    border: 2px solid gray;
+    border-radius: 10px;
+    margin: 30px 0;
+    padding: 20px 30px;
+    font-size: 15px;
+    font-weight: 300;
+}
+.Scheduled-container .Plaza-Hotel{
+   height: 159px;
+   width: 100%;
+   border: 2px solid gray;
+   border-radius: 10px;
+   margin-top: 20px;
+   padding: 10px;
+}
+
+.Scheduled-container .Plaza-Hotel .Scheduled-purpule{
+    height: 18px;
+    width: 65px;
+    border-radius: 15px;
+    background-color: #C5CDFD;
+    color: #193EDE;
+    font-size: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 10px;
+}
+.Scheduled-container .Plaza-Hotel .HIGH-RISK-red{
+    height: 18px;
+    width: 65px;
+    border-radius: 15px;
+    background-color: #FDC5D7;
+    color: #FA2D30;
+    font-size: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 10px;
+
+}
+.Plaza-Hotel span{
+    font-size: 11px;
+}
+.Plaza-Hotel .mid-text{
+    margin-left: 350px;
+}
+.Plaza-Hotel .end-text{
+    margin-left: 300px;
+}
+.Plaza-Hotel .View-Details{
+    width: 49%;
+    height: 31px;
+    background-color: #E2EBFD;
+    color: #0525F3;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 11px;
+    margin-right: 20px;
+    margin-top: 20px;
+
+}
+.Plaza-Hotel .Reschedule{
+    width: 49%;
+    height: 31px;
+    background-color: #F3E9FA;
+    color: #7926C7;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 11px;
+    margin-top: 20px;
+
+    
+}
+
+.Plaza-Hotel .Progress-purpule{
+    height: 18px;
+    width: 65px;
+    border-radius: 15px;
+    background-color: #FDC5FC;
+    color: #750372;
+    font-size: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 10px;
+
+}
+.Plaza-Hotel .MEDIUM-RISK-RISK-yellow{
+    height: 18px;
+    width: 75px;
+    border-radius: 15px;
+    background-color: #FBF5C0;
+    font-size: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 10px;
+
+}
+.Plaza-Hotel .View-Details1{
+    width: 100%;
+    height: 31px;
+    background-color: #E2EBFD;
+    color: #0525F3;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 11px;
+    margin-right: 20px;
+    margin-top: 20px;
+
+}
+.Plaza-Hotel .Assignment-yellow{
+    height: 18px;
+    width: 108px;
+    border-radius: 15px;
+    background-color: #FBF5C0;
+    font-size: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 10px;
+
+}
+.Plaza-Hotel .LOW-RISK-green{
+    height: 18px;
+    width: 65px;
+    border-radius: 15px;
+    background-color:#BFEED5;
+    font-size: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 10px;
+
+}
+.Plaza-Hotel .Assign{
+    width: 49%;
+    height: 31px;
+    background-color: #E0FFEE;
+    color: green;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 11px;
+    margin-right: 20px;
+    margin-top: 20px;
+
+}
+.Inspector-Workload{
+    width: 100%;
+    height: 580px;
+    border: 2px solid gray;
+    border-radius: 10px;
+    padding: 30px;
+    font-size: 15px;
+    font-weight: 300;
+}
+.Inspector-cards{
+    width: 100%;
+    height: 80px;
+    border-radius: 10px;
+    background-color: #F0F0F0;
+    margin-top: 20px;
+    padding: 20px 15px;
+    line-height: 15px;
+}
+.Inspector-cards .Available-green{
+    width: 65px;
+    height: 18px;
+    border-radius: 15px;
+    background-color: #E0FFEE;
+    font-size: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 15px;
+}
+.div-status{
+    height: 3px;
+    width: 65px;
+    background-color: #BFBABA;
+    border-radius: 5px;
+    margin-left: 10px;
+}
+.Inspector-cards .left-flex{
+ display: flex;
+ align-items: center;
+}
+.Inspector-cards .right-flex{
+ display: flex;
+ align-items: center;
+ margin-left: 750px;
+}
+.status-blue{
+    height: 3px;
+    width: 80%;
+    background-color: #0525F3;
+    border-radius: 5px;
+    
+}
+.Inspector-cards .right-flex .star{
+    color: goldenrod;
+}
+.Inspector-cards .small-font{
+    font-size: 11px;
+
+}
+.status-blue1{
+    height: 3px;
+    width: 85%;
+    background-color: #0525F3;
+    border-radius: 5px;
+    
+}
+.status-blue2{
+    height: 3px;
+    width: 70%;
+    background-color: #0525F3;
+    border-radius: 5px;
+    
+}
+.Inspector-cards .Inspection-yellow{
+    width: 76px;
+    height: 18px;
+    border-radius: 15px;
+    background-color: #FFEDA6;
+    font-size: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 15px;
+}
+.status-blue3{
+    height: 3px;
+    width: 65%;
+    background-color: #0525F3;
+    border-radius: 5px;
+    
+}

@@ -1,0 +1,287 @@
+.State-Level-container{
+    min-height: 1350px ;
+    width: 82%;
+    margin: auto;
+    padding: 20px 0;
+    
+}
+.State-Level-container .first-text{
+    font-size: 12px;
+    font-weight: 500;
+}
+.State-Level-container .purple-color-div{
+    width: 25%;
+    height: 67px;
+    border-radius: 10px;
+    background-color: #E1EEFF;
+    border: 1px solid #0E49F8;
+    padding: 20px 0 0 20px;
+    margin: 0;
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 20px;
+}
+.State-Level-container .purple-color-div span{
+    font-size: 12px;
+    font-weight: 400;
+}
+.State-Level-container .yellow-color-div{
+    width: 25%;
+    height: 67px;
+    border-radius: 10px;
+    background-color: #FBF4D8;
+    border: 1px solid #FFF709;
+    padding: 20px 0 0 20px;
+    margin: 0;
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 20px;
+}
+ .State-Level-container .yellow-color-div span{
+   font-size: 12px;
+    font-weight: 400;
+}
+.State-Level-container .red-color-div{
+    width: 25%;
+    height: 67px;
+    border-radius: 10px;
+    border: 1px solid #F63404;
+    background-color: #F1C7C7;
+    padding: 20px 0 0 20px;
+    margin: 0 0px 0 10px;
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 20px;
+}
+.State-Level-container .red-color-div span{
+    font-size: 12px;
+    font-weight: 400;
+}
+ .State-Level-container .green-color-div{
+    width: 25%;
+    height: 67px;
+    border-radius: 10px;
+    background-color:#E0FFEE;
+    border: 1px solid #076B2F;
+    padding: 20px 0 0 20px;
+    margin: 0 10px 0 10px;
+    font-size: 20px;
+    font-weight: 300;
+    line-height: 20px;
+}
+.State-Level-container .green-color-div span{
+    font-size: 12px;
+    font-weight: 400;
+}
+.State-Level-container .State-Performance{
+    height: 362px;
+    width: 100%;
+    border: 1px solid gray;
+    border-radius: 10px;
+    padding: 15px 20px;
+    font-size: 12px;
+    font-weight: 400;
+}
+.State-Performance .title{
+    height: 42px;
+    width: 100%;
+    background-color: #F0F0F0;
+    border-radius: 5px;
+    margin-top: 15px;
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 25px;
+    font-size: 11px;
+    font-weight: 600 !important;
+}
+.State-Performance .sub-title{
+    height: 42px;
+    width: 100%;
+    border-radius: 5px;
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 25px;
+    font-size: 10px;
+    font-weight: 300 !important;
+    border-bottom: 2px solid gray;
+}
+.sub-title .bar-gray{
+    height: 7px;
+    width: 202px;
+    border-radius: 10px;
+    background-color: #D9D9D9;
+    margin-right: 5px;
+
+}
+.sub-title .bar-gray .status-green{
+        height: 7px;
+    width: 75.6%;
+    border-radius: 10px;
+    background-color:#00AB40;
+    margin-right: 5px;
+}
+.sub-title .bar-gray .status-green1{
+        height: 7px;
+    width: 78.2%;
+    border-radius: 10px;
+    background-color:#00AB40;
+    margin-right: 5px;
+}
+
+.sub-title .bar-gray .status-gold{
+        height: 7px;
+    width: 67.9%;
+    border-radius: 10px;
+    background-color:#D08700;
+    margin-right: 5px;
+}
+.sub-title .bar-gray .status-gold1{
+        height: 7px;
+    width: 66.9%;
+    border-radius: 10px;
+    background-color:#D08700;
+    margin-right: 5px;
+}
+.sub-title .bar-gray .status-gold2{
+        height: 7px;
+    width: 67%;
+    border-radius: 10px;
+    background-color:#D08700;
+    margin-right: 5px;
+}
+.sub-title span{
+    font-size: 12px;
+    font-weight: 400;
+}
+.sub-title .arrow-green{
+    color: #00BE4B;
+    font-weight: 500;
+    font-size: 13px;
+}
+.sub-title .arrow-black{
+    color: black;
+    font-weight: 700 !important;
+    font-size: 15px;
+}
+.sub-title .arrow-red{
+     color: red;
+    font-weight: 500;
+    font-size: 13px;
+}
+.Regional-Performance{
+    height: 566px;
+    width: 49%;
+    border-radius: 10px;
+    border: 1px solid gray;
+    padding: 15px 25px;
+    font-size: 11px;
+    font-weight: 500;
+}
+.Regional-Performance .South-west{
+    height: 71px;
+    width: 100%;
+    border: 1px solid gray;
+    border-radius: 10px;
+    margin-top: 10px;
+    padding: 5px 15px;
+}
+.Regional-Performance .South-west span{
+    font-weight: 300;
+}
+.Regional-Performance1{
+    height: 566px;
+    width: 49%;
+    border: 1px solid gray;
+    border-radius: 10px;
+    padding: 10px 15px ;
+    font-size: 12px;
+    font-weight: 500;
+}
+.Regional-Performance1 .cards{
+    height: 51px;
+    width: 100%;
+    border-radius: 5px;
+    background-color: #F8F8F8;
+    margin: 15px 0;
+    padding: 7px;
+    font-weight: 300;
+}
+.cards .circle1{
+    height: 30px;
+    width: 31px;
+    border-radius: 60px;
+    background-color: #F3E3A2;
+    color: #F79C08;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.cards span{
+    color: gold;
+}
+.cards .circle2{
+    height: 30px;
+    width: 31px;
+    border-radius: 60px;
+    background-color: #D7D6D4;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.cards .circle3{
+    height: 30px;
+    width: 31px;
+    border-radius: 60px;
+    background-color: #F8D1AF;
+    color: #AF0303;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.cards .circle4{
+    height: 30px;
+    width: 31px;
+    border-radius: 60px;
+    background-color: #C9D4FD;
+    color: #0B29F0;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.cards .circle5{
+    height: 30px;
+    width: 31px;
+    border-radius: 60px;
+    background-color: #CAB1DB;
+    color: #590C91;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.State-Coordinators{
+    height: 168px;
+    width: 100%;
+    border: 1px solid gray;
+    border-radius: 10px;
+    margin: 30px 0;
+    font-size: 13px;
+    font-weight: 500;
+    padding: 10px 15px;
+}
+.State-Coordinators .Lagos-card{
+    height: 101px;
+    width: 32.5%;
+    padding: 10px 15px;
+    border: 1px solid gray;
+    border-radius: 10px;
+    margin: 10px 0;
+}
+.State-Coordinators .Lagos-card span{
+    font-size: 12px;
+    font-weight: 300;
+}

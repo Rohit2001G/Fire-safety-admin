@@ -1,0 +1,188 @@
+.User-container{
+    min-height: 750px ;
+    width: 82%;
+    margin: auto;
+    padding: 20px 0;
+}
+.User-Management{
+    font-size: 12px;
+    font-weight: 600;
+    display: flex;
+    justify-content: space-between;
+}
+.User-Management .Add-blue{
+    width: 130px;
+    height: 37px;
+    border-radius: 7px;
+    background-color:#0525F3;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 15px;
+    font-weight: 500;
+    cursor: pointer;
+}
+.User-container .purple-color-div{
+    width: 25%;
+    height: 67px;
+    border-radius: 10px;
+    background-color: #E1EEFF;
+    border: 1px solid #0E49F8;
+    margin: 20px 10px 30px 0;
+    padding: 20px 0 0 20px;
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 20px;
+}
+.User-container .purple-color-div span{
+    font-size: 12px;
+    font-weight: 400;
+}
+.User-container .green-color-div{
+    width: 25%;
+    height: 67px;
+    border-radius: 10px;
+    background-color:#E0FFEE;
+    border: 1px solid #076B2F;
+
+    margin: 20px 0px 30px 0;
+    padding: 20px 0 0 20px;
+    font-size: 20px;
+    font-weight: 300;
+    line-height: 20px;
+}
+.User-container .green-color-div span{
+    font-size: 12px;
+    font-weight: 400;
+}
+.User-container .yellow-color-div{
+    width: 25%;
+    height: 67px;
+    border-radius: 10px;
+    background-color: #FBF4D8;
+    border: 1px solid #FFF709;
+
+    margin: 20px 10px 30px 10px;
+    padding: 20px 0 0 20px;
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 20px;
+}
+ .User-container .yellow-color-div span{
+   font-size: 12px;
+    font-weight: 400;
+}
+.User-container .red-color-div{
+    width: 25%;
+    height: 67px;
+    border-radius: 10px;
+    border: 1px solid #767271;
+
+    margin: 20px 10px 30px 0;
+    padding: 20px 0 0 20px;
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 20px;
+}
+.User-container .red-color-div span{
+    font-size: 12px;
+    font-weight: 400;
+}
+ 
+
+.System-Users{
+    height: 300px;
+    width: 100%;
+    border-radius: 10px;
+    border: 1px solid gray;
+    padding: 15px 20px;
+    font-size: 15px;
+    font-weight: 600 !important;
+}
+.System-Users .title{
+    height: 42px;
+    width: 100%;
+    background-color: #F0F0F0;
+    border-radius: 5px;
+    margin-top: 15px;
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 25px;
+    font-size: 14px;
+    font-weight: 600 !important;
+}
+.System-Users .sub-title{
+    height: 42px;
+    width: 100%;
+    border-radius: 5px;
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 25px;
+    font-size: 13px;
+    font-weight: 300 !important;
+    border-bottom: 2px solid gray;
+}
+.System-Users .sub-title span{
+    color: gold;
+}
+.System-Users .sub-title .Federal-purple{
+    height: 24px;
+    width: 68px;
+    border-radius: 5px;
+  background-color: #C9DAFF;
+  color: #0A1EA0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.System-Users .sub-title .active-green{
+    height: 24px;
+    width: 52px;
+    border-radius: 5px;
+  background-color: #E0FFEE;
+  color: #068235;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.System-Users .sub-title .inactive-gray{
+    height: 24px;
+    width: 64px;
+    border-radius: 5px;
+  background-color: #ECEFF8;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.Role-Based{
+    height: 314px;
+    width: 100%;
+    border: 1px solid gray;
+    border-radius: 10px;
+    padding: 15px 20px;
+    margin: 30px 0;
+    font-size: 13px;
+    font-weight: 600;
+}
+.Role-based-card{
+    height: 220px;
+    width: 32.5%;
+    border: 1px solid gray;
+    border-radius: 10px;
+    padding: 15px 25px;
+    margin-top: 15px;
+    font-size: 12px;
+    font-weight: 400;
+}
+.Role-based-card .circle-green{
+    height: 5px;
+    width: 5px;
+    border-radius: 50%;
+    background-color: #00BE4B;
+    margin-right: 5px;
+}
+.Role-based-card span{
+    font-size: 10px;
+    font-weight: 200;
+}

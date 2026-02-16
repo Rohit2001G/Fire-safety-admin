@@ -1,0 +1,190 @@
+.Property-container{
+    min-height: 750px ;
+    width: 82%;
+    margin: auto;
+    padding: 20px 0;
+}
+.Property-review{
+    font-size: 12px;
+    font-weight: 300;
+    display: flex;
+    justify-content: space-between;
+}
+.Property-review .Export-green{
+    width: 150px;
+    height: 37px;
+    border-radius: 7px;
+    background-color:#00BE4B;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 15px;
+    font-weight: 500;
+    cursor: pointer;
+}
+.Search-input-container{
+    height: 75px;
+    width: 100%;
+    border: 1px solid gray;
+    border-radius: 10px;
+    margin-top: 30px;
+    padding: 20px;
+}
+.Search-input-container input{
+    height: 30px;
+    width: 38%;
+    border-radius: 10px;
+    font-size: 11px;
+}
+.Search-input-container select{
+    height: 30px;
+    width: 29%;
+    padding-left: 10px;
+    border-radius: 10px;
+    font-size: 11px;
+    margin-left: 10px;
+    margin-right: 0;
+}
+.Property-container .blue-color-div{
+    width: 20%;
+    height: 75px;
+    border-radius: 10px;
+    background-color: #D8E3F9;
+    border: 1px solid #0E49F8;
+    margin: 20px 10px 30px 0;
+    padding: 20px 0 0 20px;
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 20px;
+}
+.Property-container .blue-color-div span{
+    font-size: 11px;
+    font-weight: 200;
+}
+.Property-container .green-color-div{
+   width: 20%;
+    height: 75px;
+    border-radius: 10px;
+    background-color:#E0FFEE;
+    border: 1px solid #0CCE43;
+    margin: 20px 10px 30px 0;
+    padding: 20px 0 0 20px;
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 20px;
+}
+ .Property-container .green-color-div span{
+    font-size: 11px;
+    font-weight: 200;
+}
+.Property-container .yellow-color-div{
+   width: 20%;
+    height: 75px;
+    border-radius: 10px;
+    background-color:#FBF4D8;
+    border: 1px solid #FFF709;
+    margin: 20px 10px 30px 0;
+    padding: 20px 0 0 20px;
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 20px;
+}
+.Property-container .yellow-color-div span{
+     font-size: 11px;
+    font-weight: 200;
+}
+ .Property-container .red-color-div{
+     width: 20%;
+    height: 75px;
+    border-radius: 10px;
+    background-color: #F1C7C7;
+    border: 1px solid #F63404;
+    margin: 20px 10px 30px 0;
+    padding: 20px 0 0 20px;
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 20px;
+}
+.Property-container .red-color-div span{
+    font-size: 11px;
+    font-weight: 200;
+}
+.Property-container .orange-color-div{
+    width: 20%;
+    height: 75px;
+    border-radius: 10px;
+    background-color: #FDE2BF;
+    border: 1px solid #F87B0E;
+    margin: 20px 10px 30px 0;
+    padding: 20px 0 0 20px;
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 20px;
+}
+.Property-container .orange-color-div span{
+     font-size: 11px;
+    font-weight: 200;
+}
+.Registered-Properties{
+    height: 300px;
+    width: 100%;
+    border-radius: 10px;
+    border: 1px solid gray;
+    padding: 30px 20px;
+    font-size: 12px;
+    font-weight: 600 !important;
+}
+.Registered-Properties .title{
+    height: 42px;
+    width: 100%;
+    background-color: #F0F0F0;
+    border-radius: 5px;
+    margin-top: 15px;
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 25px;
+    font-size: 11px;
+    font-weight: 600 !important;
+}
+.Registered-Properties .sub-title{
+    height: 42px;
+    width: 100%;
+    border-radius: 5px;
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 25px;
+    font-size: 10px;
+    font-weight: 300 !important;
+    border-bottom: 2px solid gray;
+}
+.Registered-Properties .sub-title .Pending-yellow{
+    height: 19px;
+    width: 55px;
+    border-radius: 10px;
+   background-color: #FFEFAF;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.Registered-Properties .sub-title .Certified-green{
+    height: 19px;
+    width: 55px;
+    border-radius: 10px;
+  background-color: #ade1c2;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: green;
+}
+.Registered-Properties .sub-title .Expired-red{
+    height: 19px;
+    width: 55px;
+    border-radius: 10px;
+  background-color: #df9696;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #E80707;
+}

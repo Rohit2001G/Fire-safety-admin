@@ -1,0 +1,46 @@
+.admin-menu-container{
+    min-height: 1200;
+    width: 200px;
+    position: sticky;
+    left: 0;
+    border-right: 2px solid gray;
+    font-size: 15px;
+    font-weight: 300;
+    padding: 60px 10px;
+
+}
+.admin-menu-container a{
+    text-decoration: none;
+    
+}
+.dash{
+    background-color: black;
+}
+.active{
+    border: 2px solid rgb(49, 122, 225);
+    padding: 8px 5px;
+    background-color: #008B38;
+    color: white;
+    border-radius: 7px;
+    font-weight: 500;
+}
+a{
+    color: black;
+    
+    
+}
+.certificate{
+   color: white;
+}
+.menu-hr{
+    height: 3px !important;
+    margin-top: 25px;
+    padding: 0;
+
+}
+.menu-span{
+    font-size: 11px;
+    font-weight: 300;
+    margin-top: 0;
+    
+}

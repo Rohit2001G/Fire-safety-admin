@@ -1,0 +1,286 @@
+.Inspector-container{
+    min-height: 1350px ;
+    width: 82%;
+    margin: auto;
+    padding: 20px 0;
+}
+.Inspector-Management{
+    font-size: 12px;
+    font-weight: 600;
+    display: flex;
+    justify-content: space-between;
+}
+.Inspector-Management .Add-blue{
+    width: 130px;
+    height: 37px;
+    border-radius: 7px;
+    background-color:#0525F3;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 15px;
+    font-weight: 500;
+    cursor: pointer;
+}
+.Inspector-container .purple-color-div{
+    width: 25%;
+    height: 67px;
+    border-radius: 10px;
+    background-color: #E1EEFF;
+    border: 1px solid #0E49F8;
+    margin: 20px 10px 30px 0;
+    padding: 20px 0 0 20px;
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 20px;
+}
+.Inspector-container .purple-color-div span{
+    font-size: 12px;
+    font-weight: 400;
+}
+.Inspector-container .pink-color-div{
+    width: 25%;
+    height: 67px;
+    border-radius: 10px;
+    background-color: #FADEF9;
+    border: 1px solid #740BBF;
+
+    margin: 20px 10px 30px 10px;
+    padding: 20px 0 0 20px;
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 20px;
+}
+ .Inspector-container .pink-color-div span{
+   font-size: 12px;
+    font-weight: 400;
+}
+.Inspector-container .brown-color-div{
+    width: 25%;
+    height: 67px;
+    border-radius: 10px;
+    border: 1px solid #767271;
+
+    margin: 20px 10px 30px 0;
+    padding: 20px 0 0 20px;
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 20px;
+}
+.Inspector-container .brown-color-div span{
+    font-size: 12px;
+    font-weight: 400;
+}
+ .Inspector-container .green-color-div{
+    width: 25%;
+    height: 67px;
+    border-radius: 10px;
+    background-color:#E0FFEE;
+    border: 1px solid #076B2F;
+
+    margin: 20px 0px 30px 0;
+    padding: 20px 0 0 20px;
+    font-size: 20px;
+    font-weight: 300;
+    line-height: 20px;
+}
+.Inspector-container .green-color-div span{
+    font-size: 12px;
+    font-weight: 400;
+}
+.Inspector-Performance{
+    height: 388px;
+    width: 100%;
+    /* border: 1px solid gray; */
+    border-radius: 10px;
+    padding: 10px 15px ;
+    font-size: 12px;
+    font-weight: 500;
+}
+.Inspector-Performance .cards{
+    height: 63px;
+    width: 100%;
+    border-radius: 10px;
+    background-color: #F8F8F8;
+    margin: 15px 0;
+    padding: 15px;
+    font-weight: 300;
+}
+.cards .circle1{
+    height: 30px;
+    width: 31px;
+    border-radius: 60px;
+    background-color: #F3E3A2;
+    color: #F79C08;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.cards span{
+    color: gold;
+}
+.cards .circle2{
+    height: 30px;
+    width: 31px;
+    border-radius: 60px;
+    background-color: #D7D6D4;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.cards .circle3{
+    height: 30px;
+    width: 31px;
+    border-radius: 60px;
+    background-color: #F8D1AF;
+    color: #AF0303;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.cards .circle4{
+    height: 30px;
+    width: 31px;
+    border-radius: 60px;
+    background-color: #C9D4FD;
+    color: #0B29F0;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.All-Inspectors{
+    height: 300px;
+    width: 100%;
+    border-radius: 10px;
+    /* border: 1px solid gray; */
+    padding: 20px 15px;
+    font-size: 12px;
+    font-weight: 600 !important;
+    margin: 30px 0;
+}
+.All-Inspectors .title{
+    height: 42px;
+    width: 100%;
+    background-color: #F0F0F0;
+    border-radius: 5px;
+    margin-top: 15px;
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 25px;
+    font-size: 14px;
+    font-weight: 600 !important;
+}
+.All-Inspectors .sub-title{
+    height: 42px;
+    width: 100%;
+    border-radius: 5px;
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 25px;
+    font-size: 13px;
+    font-weight: 300 !important;
+    border-bottom: 2px solid gray;
+}
+.All-Inspectors .sub-title span{
+    color: gold;
+}
+.All-Inspectors .sub-title .Assignment-blue{
+    height: 19px;
+    width: 123px;
+    border-radius: 5px;
+  background-color: #C9DAFF;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.All-Inspectors .sub-title .Available-green{
+    height: 19px;
+    width: 84px;
+    border-radius: 5px;
+  background-color: #E0FFEE;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.Inspector-Training-container{
+    height: 348px;
+    width: 100%;
+    /* border: 1px solid gray; */
+    border-radius: 10px;
+    padding: 15px 20px;
+    font-size: 15px ;
+    font-weight: 500;
+}
+.Inspector-Training{
+    height: 230px;
+    width: 49%;
+    /* border: 1px solid gray; */
+    border-radius: 10px;
+    padding: 10px 20px;
+    font-size: 12px;
+    font-weight: 600 !important;
+    margin: 20px 0;
+}
+.Inspector-Training .blue-card{
+    height: 51px;
+    width: 100%;
+    border-radius: 5px;
+    background-color: #E5EEFB;
+    display: flex;
+    justify-content: space-between;
+    padding: 7px 20px;
+    font-size: 13px;
+    font-weight: 400;
+    margin-top: 10px;
+}
+.Inspector-Training1 .status-gray{
+    height: 7px;
+    width: 100%;
+    background-color: #EDEDED;
+    border-radius: 10px;
+}
+
+.Inspector-Training .status-green{
+    height: 7px;
+    width: 35%;
+    background-color:#00BE4B;
+    border-radius: 10px;
+}
+
+.Inspector-Training1{
+    height: 230px;
+    width: 49%;
+    /* border: 1px solid gray; */
+    border-radius: 10px;
+    padding: 10px 20px;
+    font-size: 12px;
+    font-weight: 600 !important;
+    margin: 20px 0;
+}
+.Inspector-Training1 span{
+    font-size: 12px;
+    font-weight: 400;
+}
+.Inspector-Training1 .status-green1{
+    height: 7px;
+    width: 85%;
+    background-color:#00BE4B;
+    border-radius: 10px;
+}
+.Inspector-Training1 .status-green2{
+    height: 7px;
+    width: 80%;
+    background-color:#00BE4B;
+    border-radius: 10px;
+}
+.Inspector-Training1 .status-green3{
+    height: 7px;
+    width: 100%;
+    background-color:#00BE4B;
+    border-radius: 10px;
+}

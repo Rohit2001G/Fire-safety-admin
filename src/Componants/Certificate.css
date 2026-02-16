@@ -1,0 +1,236 @@
+.certificate-container{
+    min-height: 1250px ;
+    width: 82%;
+    margin: auto;
+    padding: 20px 0;
+}
+.application-review{
+    font-size: 12px;
+    font-weight: 300;
+    display: flex;
+    justify-content: space-between;
+}
+select{
+    height: 25px;
+    width: 126px;
+    border-radius: 6px;
+    margin-right: 15px;
+    font-size: 11px;
+    font-weight: 400;
+}
+.yellow-color-div{
+    width: 25%;
+    height: 67px;
+    border-radius: 10px;
+    background-color: #FFEEBB;
+    margin: 20px 10px 30px 0;
+    padding: 20px 0 0 20px;
+    font-size: 20px;
+    font-weight: 300;
+    line-height: 20px;
+}
+.yellow-color-div span{
+    font-size: 12px;
+}
+.purple-color-div{
+    width: 25%;
+    height: 67px;
+    border-radius: 10px;
+    background-color: #C2D6FF;
+    margin: 20px 10px 30px 0;
+    padding: 20px 0 0 20px;
+    font-size: 20px;
+    font-weight: 300;
+    line-height: 20px;
+}
+.purple-color-div span{
+    font-size: 12px;
+}
+.green-color-div{
+    width: 25%;
+    height: 67px;
+    border-radius: 10px;
+    background-color: #E0FFEE;
+    margin: 20px 10px 30px 0;
+    padding: 20px 0 0 20px;
+    font-size: 20px;
+    font-weight: 300;
+    line-height: 20px;
+}
+.green-color-div span{
+    font-size: 12px;
+}
+.red-color-div{
+    width: 25%;
+    height: 67px;
+    border-radius: 10px;
+    background-color:#FFEDED;
+    margin: 20px 0px 30px 0;
+    padding: 20px 0 0 20px;
+    font-size: 20px;
+    font-weight: 300;
+    line-height: 20px;
+}
+.red-color-div span{
+    font-size: 12px;
+}
+.Application-Queue{
+    width: 100%;
+    height: 1455px;
+    border: 2px solid gray;
+    border-radius: 10px;
+    margin: 10px 0 30px 0;
+    padding: 10px;
+}
+.Application-Queue-text{
+    font-weight: 300;
+    font-size: 13px;
+    margin-left: 40px;
+}
+.Skyline-card{
+    height: 432px;
+    width: 95%;
+    margin: auto;
+    border: 2px solid gray;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: 300;
+    padding: 15px;
+    margin-bottom: 30px;
+}
+.Skyline-card .skyline-text{
+    font-weight: 500;
+}
+.yellow-pending{
+    width: 130px;
+    height: 26px;
+    border-radius: 15px;
+    background-color: #FFEDA6;
+    color: #9D4F0B;
+    padding: 2px 7px;
+    margin-left: 15px;
+}
+.red-High{
+    width: 108px;
+    height: 26px;
+    border-radius: 15px;
+    background-color: #FFD5CA;
+    color: #9D4F0B;
+    padding: 2px 7px;
+    margin-left: 15px;
+}
+.Skyline-card .document-status{
+    height: 104px;
+    width: 100%;
+    border-radius: 10px;
+    background-color: #F0F0F0;
+    padding: 7px;
+}
+.Skyline-card .document-status span{
+    font-weight: 500;
+    margin-left: 20px;
+}
+.document-status .right-text{
+    margin-left: 400px;
+}
+.document-status .right-text1{
+    margin-left: 443px;
+}
+.Skyline-card .Self-Assessment{
+    width: 100%;
+    height: 104px;
+    border: 2px solid gray;
+    border-radius: 10px;
+    padding: 10px 30px;
+    margin-top: 15px;
+    background-color: #F0F0F1;
+}
+.Skyline-card .Self-Assessment .white-status2{
+    width: 85%;
+    height: 5px;
+    border-radius: 10px;
+    background-color: #FFFFFF;
+    margin-top: 15px;
+    margin-right: 20px;
+    margin-bottom: 10px;
+}
+.white-status2 .blue-status2{
+    width: 75%;
+    height: 5px;
+    border-radius: 10px;
+    background-color: #0525F3;
+    
+}
+.Review-blue{
+    width: 157px;
+    height: 26px;
+    border-radius: 5px;
+    background-color: #0525F3;
+    margin-top: 10px;
+    color: white;
+    font-size: 14px;
+    font-weight: 400;
+    padding-top: 3px;
+    margin-right: 10px;
+}
+.Approve-green{
+     width: 95px;
+    height: 26px;
+    border-radius: 5px;
+    background-color: #00AB40;
+    margin-top: 10px;
+    color: white;
+    font-size: 14px;
+    font-weight: 400;
+    padding-top: 3px;
+    margin-right: 10px;
+}
+.Reject-red{
+     width: 79px;
+    height: 26px;
+    border-radius: 5px;
+    background-color: #FE5656;
+    margin-top: 10px;
+    color: white;
+    font-size: 14px;
+    font-weight: 400;
+    padding-top: 3px;
+    margin-right: 10px;
+}
+.Documents-gray{
+     width: 103px;
+    height: 26px;
+    border-radius: 5px;
+    background-color: #D9D9D9;
+    margin-top: 10px;
+    font-size: 14px;
+    font-weight: 400;
+    padding-top: 3px;
+    margin-right: 10px;
+}
+.purple-Document{
+     width: 158px;
+    height: 26px;
+    border-radius: 15px;
+    background-color: #C5CDFD;
+    color: #0525F3;
+    padding: 2px 7px;
+    margin-left: 15px;
+}
+.yellow-Medium{
+     width: 78px;
+    height: 26px;
+    border-radius: 15px;
+    background-color:#FFEDA6;
+    color: #735D05;
+    padding: 2px 7px;
+    margin-left: 15px;
+}
+.gray-Low{
+     width: 56px;
+    height: 26px;
+    border-radius: 15px;
+    background-color:#D9D9D9;
+    padding: 2px 12px;
+    margin-left: 15px;
+}

@@ -1,0 +1,373 @@
+.Enforcement-container{
+    min-height: 1850px ;
+    width: 82%;
+    margin: auto;
+    padding: 20px 0;
+}
+.Enforcement-review{
+    font-size: 12px;
+    font-weight: 300;
+    display: flex;
+    justify-content: space-between;
+}
+.Notice-red{
+    width: 168px;
+    height: 37px;
+    border-radius: 7px;
+    background-color:#FF0808;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 15px;
+    font-weight: 500;
+}
+.Enforcement-container .red-color-div{
+    width: 25%;
+    height: 67px;
+    border-radius: 10px;
+    background-color: #F7E4DE;
+    border: 1px solid #FF5E5E;
+    margin: 20px 10px 30px 0;
+    padding: 20px 0 0 20px;
+    font-size: 20px;
+    font-weight: 300;
+    line-height: 20px;
+}
+.Enforcement-container .red-color-div span{
+    font-size: 12px;
+}
+.Enforcement-container .gold-color-div{
+    width: 25%;
+    height: 67px;
+    border-radius: 10px;
+    background-color: #FEF0E8;
+    border: 1px solid #FF9D00;
+
+    margin: 20px 10px 30px 0;
+    padding: 20px 0 0 20px;
+    font-size: 20px;
+    font-weight: 300;
+    line-height: 20px;
+}
+ .Enforcement-container .gold-color-div span{
+    font-size: 12px;
+}
+.Enforcement-container .yellow-color-div{
+    width: 25%;
+    height: 67px;
+    border-radius: 10px;
+    background-color: #F7F5E1;
+    border: 1px solid #FFD035;
+
+    margin: 20px 10px 30px 0;
+    padding: 20px 0 0 20px;
+    font-size: 20px;
+    font-weight: 300;
+    line-height: 20px;
+}
+.Enforcement-container .yellow-color-div span{
+    font-size: 12px;
+}
+ .Enforcement-container .green-color-div{
+    width: 25%;
+    height: 67px;
+    border-radius: 10px;
+    background-color:#E0FFEE;
+    border: 1px solid #076B2F;
+
+    margin: 20px 0px 30px 0;
+    padding: 20px 0 0 20px;
+    font-size: 20px;
+    font-weight: 300;
+    line-height: 20px;
+}
+.Enforcement-container .green-color-div span{
+    font-size: 12px;
+}
+.Violation-Breakdown{
+    width: 100%;
+    height: 270px;
+    border: 2px solid gray;
+    border-radius: 10px;
+    padding: 20px 15px;
+    font-size: 11px;
+    font-weight: 500;
+}
+.Violation-Breakdown .fire-detaction{
+    height: 57px;
+    width: 49.3%;
+    border-radius: 10px;
+    background-color: #F8F8F8;
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+   margin-top: 10px;
+   padding-left: 20px;
+   padding-right: 20px;
+   
+   
+}
+.fire-detaction .red-dot{
+    height: 6px;
+    width: 6px;
+    border-radius: 10px;
+    background-color: #FF0D0D;
+    margin-right: 8px;
+}
+.fire-detaction .yellow-dot{
+    height: 6px;
+    width: 6px;
+    border-radius: 10px;
+    background-color: #FCB42E;
+    margin-right: 8px;
+}
+.fire-detaction .black-dot{
+    height: 6px;
+    width: 6px;
+    border-radius: 10px;
+    background-color: black;
+    margin-right: 8px;
+}
+.Active-Enforcement{
+    min-height: 600px;
+    width: 100%;
+    border: 2px solid gray;
+    border-radius: 10px;
+    margin-top: 30px;
+    padding: 20px 25px;
+    font-size: 11px;
+    font-weight: 500;
+}
+.Active-Enforcement .Sunset-Hotel-card{
+    height: 156px;
+    width: 100%;
+    border: 2px solid gray;
+    border-radius: 10px;
+    padding: 10px 15px;
+    margin-top: 20px;
+}
+.Sunset-Hotel-card .Critical-red{
+    width: 50px;
+    height: 14px;
+    border-radius: 10px;
+    background-color: #F5CDD1;
+    margin-left: 15px;
+    font-weight: 300;
+    color: #730707;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.Sunset-Hotel-card .Pending-red{
+    width: 105px;
+    height: 14px;
+    border-radius: 10px;
+    background-color: #F5CDD1;
+    margin-left: 10px;
+    font-weight: 300;
+    color: #730707;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.Sunset-Hotel-card .view-blue{
+    height: 35px;
+    width: 372px;
+    border-radius: 10px;
+    background-color: #DCE5FF;
+    display: flex;
+    align-items: center;
+   justify-content: center;
+   color: #0525F3;
+   margin: 7px 20px 0 0;
+}
+.Sunset-Hotel-card span{
+    font-weight: 300;
+}
+.Sunset-Hotel-card .Send-red{
+    height: 35px;
+    width: 372px;
+    border-radius: 10px;
+    background-color: #FAE1CB;
+    display: flex;
+    align-items: center;
+   justify-content: center;
+   color: #FF270B;
+   margin: 7px 20px 0 0;
+}
+.Sunset-Hotel-card .Refresh-purpule{
+    height: 35px;
+    width: 372px;
+    border-radius: 10px;
+    background-color: #EFDBFE;
+    display: flex;
+    align-items: center;
+   justify-content: center;
+   color: #5D099D;
+   margin: 7px 20px 0 0;
+}
+.Sunset-Hotel-card .High-yellow{
+    width: 50px;
+    height: 14px;
+    border-radius: 10px;
+    background-color: #FDE0C1;
+    margin-left: 15px;
+    font-weight: 300;
+    color: #730707;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.Sunset-Hotel-card .Correction-yellow{
+    width: 95px;
+    height: 14px;
+    border-radius: 10px;
+    background-color: #FFF8C1;
+    margin-left: 15px;
+    font-weight: 300;
+    color: #704A04;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.Sunset-Hotel-card .Issued-blue{
+    width: 95px;
+    height: 14px;
+    border-radius: 10px;
+    background-color: #E5EDFF;
+    margin-left: 15px;
+    font-weight: 300;
+    color: #0525F3;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.Sunset-Hotel-card .inspection-purple{
+    width: 95px;
+    height: 14px;
+    border-radius: 10px;
+    background-color: #DAC1F9;
+    margin-left: 15px;
+    font-weight: 300;
+    color: #704A04;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.Penalty-container{
+    height: 415px;
+    width: 100%;
+    border: 2px solid gray;
+    border-radius: 10px;
+    padding: 20px;
+    margin-top: 30px;
+    font-size: 11px;
+    font-weight: 500;
+}
+.Penalty-container .total-red{
+    width: 33%;
+    height: 99px;
+    border: 1px solid #FF8A86;
+    border-radius: 10px;
+    background-color: #FDEAEA;
+    margin-top: 20px;
+    margin-right: 20px;
+    padding: 20px;
+    font-size: 11px;
+    font-weight: 300;
+}
+.total-red .span-red{
+    font-size: 15px;
+    font-weight: 400;
+    color: #FF0000;
+}
+.Penalty-container .Penalties-green{
+    width: 33%;
+    height: 99px;
+    border: 1px solid #6AFFA5;
+    border-radius: 10px;
+    background-color: #DFFFEC;
+    margin-top: 20px;
+    margin-right: 20px;
+    padding: 20px;
+    font-size: 11px;
+    font-weight: 300;
+}
+.Penalties-green .span-green{
+    font-size: 15px;
+    font-weight: 400;
+    color: #088838;
+}
+.Penalty-container .Outstanding-gold{
+    width: 33%;
+    height: 99px;
+    border: 1px solid #E49A11;
+    border-radius: 10px;
+    background-color: #F7EFE1;
+    margin-top: 20px;
+    margin-right: 20px;
+    padding: 20px;
+    font-size: 11px;
+    font-weight: 300;
+}
+.Outstanding-gold .span-gold{
+    font-size: 15px;
+    font-weight: 400;
+    color:#855908;
+}
+.Penalty-container .title{
+    height: 42px;
+    width: 100%;
+    background-color: #F0F0F0;
+    border-radius: 5px;
+    margin-top: 30px;
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 25px;
+    font-size: 11px;
+}
+.Penalty-container .sub-title{
+    height: 42px;
+    width: 100%;
+    border-radius: 5px;
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 25px;
+    font-size: 11px;
+    font-weight: 300;
+    border-bottom: 2px solid gray;
+}
+.Penalty-container .sub-title .Pending-red{
+    height: 19px;
+    width: 64px;
+    border-radius: 10px;
+    background-color: #FF8A86;
+    color: red;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.Penalty-container .sub-title a{
+    text-decoration: none;
+}
+.Penalty-container .sub-title .Partial-yellow{
+    height: 19px;
+    width: 64px;
+    border-radius: 10px;
+   background-color: #e7d5b8;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #E49A11;
+}
+.Penalty-container .sub-title .Paid-green{
+    height: 19px;
+    width: 64px;
+    border-radius: 10px;
+  background-color: #ade1c2;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: green;
+}
