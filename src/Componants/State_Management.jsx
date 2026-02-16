@@ -1,13 +1,13 @@
 import React from "react";
 // import { Link } from "react-router-dom";
 import "../Componants/State_Management.css";
-import Navbar_admin from "./NavbarAdmin";
+import NavbarAdmin from "./NavbarAdmin";
 import Menu from "./Menu";
 
 function State_Management() {
   return (
     <>
-      <Navbar_admin />
+      <NavbarAdmin />
 
       <div className="d-flex">
         <Menu />

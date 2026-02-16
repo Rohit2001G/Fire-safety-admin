@@ -1,7 +1,7 @@
 import React from "react";
 // import { Link } from "react-router-dom";
 import "../Componants/User_Management.css";
-import Navbar_admin from "./NavbarAdmin";
+import NavbarAdmin from "./NavbarAdmin";
 import Menu from "./Menu";
 import Delete from "../Assets/Groupdelet.svg";
 import Roleblue from "../Assets/role-blue.svg";
@@ -10,7 +10,7 @@ import Roleblue from "../Assets/role-blue.svg";
 function User_Management() {
   return (
     <>
-      <Navbar_admin />
+      <NavbarAdmin />
 
       <div className="d-flex">
         <Menu />

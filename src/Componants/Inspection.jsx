@@ -1,6 +1,6 @@
 import React from "react";
 import "../Componants/Inspection.css";
-import Navbar_admin from "./NavbarAdmin";
+import NavbarAdmin from "./NavbarAdmin";
 import Menu from "./Menu";
 import Location from "../Assets/mini-location.svg";
 import Date from "../Assets/mini-date.svg";
@@ -10,7 +10,7 @@ import user from "../Assets/mini-user.svg";
 function Inspection() {
   return (
     <>
-      <Navbar_admin />
+      <NavbarAdmin />
 
       <div className="d-flex">
         <Menu />

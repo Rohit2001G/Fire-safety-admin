@@ -1,7 +1,7 @@
 import React from "react";
 import "../Componants/Dashboard.css";
 // import { Link } from 'react-router-dom';
-import Navbar_admin from "./NavbarAdmin";
+import NavbarAdmin from "./NavbarAdmin";
 import Menu from "./Menu";
 import logo1 from "../Assets/dashbord-logo1.png";
 import logo3 from "../Assets/dashbord-logo3.png";
@@ -13,7 +13,7 @@ import user from "../Assets/user-blue.svg";
 function Dashboard() {
   return (
     <>
-      <Navbar_admin />
+      <NavbarAdmin />
       <div className="d-flex">
         <Menu />
         <div className="dashbord-main">

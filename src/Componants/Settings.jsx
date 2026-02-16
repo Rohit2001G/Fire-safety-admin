@@ -1,7 +1,7 @@
 import React from "react";
 // import { Link } from "react-router-dom";
 import "../Componants/Settings.css";
-import Navbar_admin from "./NavbarAdmin";
+import NavbarAdmin from "./NavbarAdmin";
 import Menu from "./Menu";
 import SLogo1 from "../Assets/sLogo1.svg";
 import SLogo2 from "../Assets/sLogo2.svg";
@@ -13,7 +13,7 @@ import SLogo6 from "../Assets/sLogo6.svg";
 function Settings() {
   return (
     <>
-      <Navbar_admin />
+      <NavbarAdmin />
 
       <div className="d-flex">
         <Menu />

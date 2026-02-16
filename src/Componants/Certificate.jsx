@@ -1,6 +1,6 @@
 import React from "react";
 import "../Componants/Certificate.css";
-import Navbar_admin from "./NavbarAdmin";
+import NavbarAdmin from "./NavbarAdmin";
 import Menu from "./Menu";
 import Approve from '../Assets/mini-approve.svg'
 import Floor from '../Assets/floor.svg'
@@ -18,7 +18,7 @@ import White_cross from '../Assets/white-cross.svg'
 function Certificate() {
   return (
     <>
-      <Navbar_admin />
+      <NavbarAdmin />
       <div className="d-flex">
         <Menu />
         <div className="certificate-container">

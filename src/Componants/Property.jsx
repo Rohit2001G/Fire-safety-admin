@@ -1,17 +1,17 @@
 import React from "react";
 // import { Link } from "react-router-dom";
 import "../Componants/Property.css";
-import Navbar_admin from "./NavbarAdmin";
+import NavbarAdmin from "./NavbarAdmin";
 import Menu from "./Menu";
-import Arrowgreen from "../Assets/arrow-green.svg";
+// import Arrowgreen from "../Assets/arrow-green.svg";
 import Downloadwhite from "../Assets/dwonload-white.svg";
-import greencheck from "../Assets/green-check.svg";
+// import greencheck from "../Assets/green-check.svg";
 // import clock from "../Assets/clock.svg";
 
 function Property() {
   return (
     <>
-      <Navbar_admin />
+      <NavbarAdmin />
 
       <div className="d-flex">
         <Menu />

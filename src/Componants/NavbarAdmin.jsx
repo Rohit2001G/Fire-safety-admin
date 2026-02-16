@@ -1,6 +1,6 @@
 import React from "react";
 import { useNavigate } from "react-router-dom";
-import "../Componants/Navbar_admin.css";
+import "../Componants/NavbarAdmin.css";
 import AdminLogo from "../Assets/admin-main-logo.svg";
 import logout from "../Assets/logout.png";
 
