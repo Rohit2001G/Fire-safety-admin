@@ -4,7 +4,7 @@ import "../Componants/Navbar_admin.css";
 import AdminLogo from "../Assets/admin-main-logo.svg";
 import logout from "../Assets/logout.png";
 
-function Navbar_admin() {
+function NavbarAdmin() {
   const navigate= useNavigate();
 
   const handelLogout=()=>{
@@ -45,4 +45,4 @@ function Navbar_admin() {
   );
 }
 
-export default Navbar_admin;
+export default NavbarAdmin;
