@@ -1,7 +1,7 @@
 import React from "react";
 // import { Link } from "react-router-dom";
 import "../Componants/State_Management.css";
-import Navbar_admin from "./Navbar_admin";
+import Navbar_admin from "./NavbarAdmin";
 import Menu from "./Menu";
 
 function State_Management() {

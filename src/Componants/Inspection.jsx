@@ -1,6 +1,6 @@
 import React from "react";
 import "../Componants/Inspection.css";
-import Navbar_admin from "./Navbar_admin";
+import Navbar_admin from "./NavbarAdmin";
 import Menu from "./Menu";
 import Location from "../Assets/mini-location.svg";
 import Date from "../Assets/mini-date.svg";

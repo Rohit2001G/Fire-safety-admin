@@ -1,7 +1,7 @@
 import React from "react";
 import "../Componants/Dashboard.css";
 // import { Link } from 'react-router-dom';
-import Navbar_admin from "./Navbar_admin";
+import Navbar_admin from "./NavbarAdmin";
 import Menu from "./Menu";
 import logo1 from "../Assets/dashbord-logo1.png";
 import logo3 from "../Assets/dashbord-logo3.png";

@@ -1,7 +1,7 @@
 import React from "react";
 import { Link } from "react-router-dom";
 import "../Componants/Enforcement.css";
-import Navbar_admin from "./Navbar_admin";
+import Navbar_admin from "./NavbarAdmin";
 import Menu from "./Menu";
 import BlueEyes from "../Assets/blue-eyes.svg";
 import Exclimination from "../Assets/exclimination.svg";

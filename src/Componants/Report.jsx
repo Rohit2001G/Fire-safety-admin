@@ -1,7 +1,7 @@
 import React from "react";
 // import { Link } from "react-router-dom";
 import "../Componants/Report.css";
-import Navbar_admin from "./Navbar_admin";
+import Navbar_admin from "./NavbarAdmin";
 import Menu from "./Menu";
 import reports from "../Assets/reportsblue.svg";
 import Downloagray from "../Assets/downloadgray.svg";

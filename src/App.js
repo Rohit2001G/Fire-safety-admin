@@ -2,7 +2,7 @@ import "./App.css";
 import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
 import LandingPage from "./Componants/Landing_page";
 import Menu from "./Componants/Menu";
-import NavbarAdmin from "./Componants/Navbar_admin";
+import NavbarAdmin from "./Componants/NavbarAdmin";
 import OfficialLogin from "./Componants/Official_Login";
 import Dashboard from "./Componants/Dashboard";
 import Certificate from "./Componants/Certificate";

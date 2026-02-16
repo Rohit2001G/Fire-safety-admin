@@ -1,6 +1,6 @@
 import React from "react";
 import "../Componants/Certificate.css";
-import Navbar_admin from "./Navbar_admin";
+import Navbar_admin from "./NavbarAdmin";
 import Menu from "./Menu";
 import Approve from '../Assets/mini-approve.svg'
 import Floor from '../Assets/floor.svg'

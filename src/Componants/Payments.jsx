@@ -1,7 +1,7 @@
 import React from "react";
 // import { Link } from "react-router-dom";
 import "../Componants/Payments.css";
-import Navbar_admin from "./Navbar_admin";
+import Navbar_admin from "./NavbarAdmin";
 import Menu from "./Menu";
 import Arrowgreen from "../Assets/arrow-green.svg";
 import Downloadwhite from "../Assets/dwonload-white.svg";
